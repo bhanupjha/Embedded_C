@@ -24,7 +24,7 @@ int main()
 		if(cnt==1)
                 {
                 	printf("character is: %c\n", str1[i]);
-                        exit(0);
+                        break;
                 }
 	}
 	
