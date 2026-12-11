@@ -11,7 +11,7 @@ int main()
 	printf("Enter the string1: ");
 	scanf("%[^\n]", str1);
 	
-	int i=0, cnt, max=0, min=100;
+	int i=0, cnt=0, max=0, min=100;
 	for(i=0; str1[i]!='\0'; i++)
 	{
 		if(str1[i]!=' ' && str1[i]!='\0')
@@ -20,17 +20,16 @@ int main()
 		}
 		else
 		{
+			if(max<cnt)
+                	{
+                        	min=max;
+                        	max=cnt;
+                	}
+                	if(min>cnt && cnt!=max)
+                	{
+                        	min=cnt;
+                	}
 			cnt=0;
-		}
-
-		if(max<cnt)
-		{
-			min=max;
-			max=cnt;
-		}
-		if(min>cnt && cnt!=max)
-		{
-			min=cnt;
 		}
 	}
 	printf("%d %d\n", max, min);
