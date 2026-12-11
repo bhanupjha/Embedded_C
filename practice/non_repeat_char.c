@@ -14,19 +14,18 @@ int main()
 	for(i=0; str1[i]!='\0'; i++)
 	{
 		cnt=0;
-		for(int j=i+1; str1[j]!='\0'; j++)
+		for(int j=0; str1[j]!='\0'; j++)
          	{
 			if(str1[i]==str1[j])
 			{
 				cnt++;
-				continue;
 			}
-			if(cnt==0)
-                        {
-                        	printf("character is: %c\n", str1[i]);
-                                exit(0);
-                        }
         	}
+		if(cnt==1)
+                {
+                	printf("character is: %c\n", str1[i]);
+                        exit(0);
+                }
 	}
 	
 }
