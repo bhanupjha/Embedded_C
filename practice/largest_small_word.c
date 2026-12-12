@@ -12,7 +12,7 @@ int main()
 	scanf("%[^\n]", str1);
 	
 	int i=0, cnt=0, max=0, min=100;
-	for(i=0; str1[i]!='\0'; i++)
+	for(i=0; ; i++)
 	{
 		if(str1[i]!=' ' && str1[i]!='\0')
 		{
@@ -22,14 +22,15 @@ int main()
 		{
 			if(max<cnt)
                 	{
-                        	min=max;
                         	max=cnt;
                 	}
-                	if(min>cnt && cnt!=max)
+                	if(min>cnt)
                 	{
                         	min=cnt;
                 	}
 			cnt=0;
+			if(str1[i]=='\0')
+				break;
 		}
 	}
 	printf("%d %d\n", max, min);
